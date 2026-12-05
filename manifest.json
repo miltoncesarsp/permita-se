@@ -1,0 +1,17 @@
+{
+  "name": "Permita-se Estoque",
+  "short_name": "Estoque",
+  "start_url": "/permita-se/",
+  "scope": "/permita-se/",
+  "display": "standalone",
+  "background_color": "#faf7f5",
+  "theme_color": "#8b2c52",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/miltoncesarsp/permita-se/main/Logo%20permita-se.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
